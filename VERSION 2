@@ -1,0 +1,15 @@
+print("=== Student Info Formatter ===")
+
+fn = input("First name: ")
+ln = input("Last name: ")
+sec = input("Section: ")
+sub = input("Favorite subject: ")
+
+full = fn.capitalize() + " " + ln.title()
+
+print("\n RESULTS")
+print(f"• Full Name : {full}")
+print(f"• All Caps : {full.upper()}")
+print(f"• Section : {sec.upper()}")
+print(f"• Subject : {sub.title()}")
+print(f"• Total Length : {len(full)} chars")
